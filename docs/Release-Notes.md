@@ -1,0 +1,140 @@
+# Release Notes
+
+What changed in each version, newest first. Obelisk updates itself; see [Updating Obelisk](Updating-Obelisk.md).
+
+---
+
+## v2.1.0
+
+### New
+
+- **Servers and compute servers**. The **Nodes** page can hold computers that don't run Obelisk, reached over SSH, like a Linux box. The agent can use a server for commands and files. A compute server runs a model (vLLM, llama.cpp or Ollama) for your computer, and its replies come back through the SSH connection, so no port is opened on your network. Click **Use here**, or pick it under **Run on**. See [Servers and Clusters](Servers-and-Clusters.md).
+- **Clusters**. Several Linux computers with NVIDIA GPUs can run one model too big for any of them: Obelisk joins them with Ray and spreads the model across their GPUs with vLLM. See [Servers and Clusters](Servers-and-Clusters.md#make-a-cluster).
+- **Several GitHub accounts.** Add more than one on the GitHub card in **Connections**. One is primary; a repository that belongs to another account uses that account automatically. See [Connecting GitHub](Connecting-GitHub.md#more-than-one-account).
+- **Ask Cowork about an error.** Error messages have an **Ask Cowork** button that opens a Cowork chat about the error. Cowork looks at what's wrong in Obelisk and works through the fix with you. See [Using Cowork](Using-Cowork.md#help-with-errors-in-obelisk).
+
+### Changed
+
+- **The top of the window is one toolbar row.** The page's tabs sit in it, the Mac window buttons sit further from the corner, and on Windows the window buttons sit at its right end.
+- **Tidier worker cards on the Nodes page.** **Open chats** and **Manage** are along the bottom, with **Remote desktop** and **Remove worker** in a "⋯" menu. **Use here** sits next to the worker's model.
+
+---
+
+## v2.0.18
+
+### New
+
+- **Open a worker's screen from the master.** On the master's **Nodes** page, each Windows or Mac worker has a **Remote desktop** button. It opens your computer's own remote desktop app (Remote Desktop Connection or Windows App for a Windows worker, Screen Sharing for a Mac) through the encrypted connection between the two copies of Obelisk, so no port is opened on your network. The worker has to allow it first: on the worker, open **Nodes** and turn on **Allow remote desktop from the master**. It's off until you do, and only someone at the worker can turn it on. The agent can't use it. See [Pairing Computers with Nodes](Pairing-Computers-with-Nodes.md#remote-desktop).
+- **The window's top edge is part of the app.** There's no separate title bar any more: the sidebar and the page run up to the top of the window. On a Mac the window buttons sit over the top of the sidebar. On Windows, Obelisk draws its own minimise, maximise and close buttons at the top right. Drag the top edge to move the window, and double-click it to maximise.
+- **Shorter Activity lists.** **By model** and **By project** show your top five, then how many more there are.
+
+### Safer
+
+- **Tokens and passwords in web addresses are hidden from the agent.** A repository address with a token or password in it (`https://name:token@…`), which `git remote -v` or a git error can print, now shows as `https://[REDACTED]@…`, and so does any GitHub token, not just the one you connected.
+
+### Fixes
+
+- **Saving settings no longer loses a mail account, SSH device or model.** If you connected an account, added a device or installed a model while a settings page was open, saving that page could remove it. Now it stays.
+
+---
+
+## v2.0.17
+
+### New
+
+- **Pick which computer runs a session.** On a master, click the model name in the chat bar and choose under **Run on**: this computer or any paired worker. Each one shows its model and how many sessions it's running. A small task can go to a light worker while the bigger machines keep working, and other sessions don't change. Files, commands and approvals stay on the master. Choose before your first message to start a new session there. See [Using a Worker's Model and Handing Off Work](Using-a-Workers-Model-and-Handing-Off-Work.md).
+- **Writing that leaves Obelisk reads like a person wrote it.** When the agent or assistant writes documentation, wiki pages, reports, chart labels, emails, posts, commit messages or pull request text, it first loads the built-in humanizer skill (by Siqi Chen, MIT) and edits out the habits that give machine-written text away. Its replies to you in the chat are unchanged. Turn it off in **Settings → Agent** or **Assistant → Writing for other people**. See [Installing Skills and Plugins](Installing-Skills-and-Plugins.md).
+- **Edition name.** The sidebar shows the edition under the OBELISK title. Current builds say **Preproduction**.
+
+### Fixes
+
+- **The agent can show a page it just wrote.** Opening a saved page in the Browser tab failed with "The Browser tab shows sites on this computer (localhost)". The agent can now open an HTML file or folder by its path, and Obelisk serves it on a local address. See [Previewing Your App in the Browser Tab](Previewing-Your-App-in-the-Browser-Tab.md).
+
+---
+
+## v2.0.16
+
+### New
+
+- **See your MCP servers.** **Connections → MCP servers** lists every MCP server on this computer, from Settings and from plugins, and shows whether it's running, how long it's been up, its process number, the command it runs and its tools. If one stopped or didn't start, it says why. **Restart all** starts them again. See [Adding MCP Servers](Adding-MCP-Servers.md).
+- **MCP servers are local only, everywhere.** Obelisk only runs MCP servers that are programs on your own computer, and now can't connect to a remote one at all. A remote server in a plugin shows as "Not run: remote".
+
+### Removed
+
+- **The Tools page** (PDF Editor, Notes, Task Board, QR & Barcode) is gone, and so are the agent's matching abilities: filling PDFs, keeping notes, tracking its work on the Task Board, and making QR codes. Notes and tasks you saved are kept, untouched.
+
+### Safer by default
+
+- **Plugins that run programs** (hooks or MCP servers) can only be turned on at the computer they're on, not from a master. An update that adds hooks or MCP servers to a plugin turns it off until you review it, and a plugin you turned off stays off when it's reinstalled.
+- **Importing a backup keeps this computer's safety settings.** Permissions, auto-approve, hooks, MCP servers and the SearXNG address stay as they are. See [Backing Up and Moving Your Data](Backing-Up-and-Moving-Your-Data.md).
+- **Reading files on an SSH device outside its home folder asks.** Files in the device user's home folder can still be read without asking. See [Adding an SSH Device](Adding-an-SSH-Device.md).
+
+### Fixes
+
+- **Fewer "Model error … Retrying" messages when using a worker's model.** After a pause (a long command, or waiting for your approval), the next request went out on a connection the worker had already closed. Obelisk now opens a fresh one.
+
+---
+
+## v2.0.15
+
+A security release, from an outside security test. Update when you can.
+
+### Safer by default
+
+- **Your GitHub token only goes to GitHub.** A crafted web page or email could have tricked the agent into sending the token to a look-alike address. Every GitHub call now checks the real address first. See [Connecting GitHub](Connecting-GitHub.md).
+- **The app window is locked down.** It can only run Obelisk's own code and only talk to Obelisk, as a second line of defense if anything ever got injected into a page.
+- **Deleting memories asks.** Like deleting notes and Task Board tasks, it now asks first. See [Permissions and Auto-Approve](Permissions-and-Auto-Approve.md).
+- **More risky commands always ask.** Deleting outside the project with `find` (`-delete`, `-exec rm`, or piped to `xargs rm`) is caught like `rm`.
+- **The Browser tab's page check stays on this computer.** If a local site redirects elsewhere, the check stops and says so.
+
+### Fixes
+
+- **Undo never deletes a file that existed.** If a file couldn't be read before a step, restoring now leaves it alone. Files over 20 MB aren't copied into checkpoints. See [Reviewing and Undoing Changes](Reviewing-and-Undoing-Changes.md).
+- **Big SSH copies work.** Copying files to or from a device no longer loads the whole file into memory.
+- **Settings → Permissions:** "Read and list notes", "Save notes" and "Delete notes" now take effect (some of these rows did nothing before), and the duplicate activity row is gone.
+- **Pull requests on oddly named branches** (with `#`, `&` or spaces) are found.
+
+---
+
+## v2.0.14
+
+### New
+
+- **Sessions name themselves.** After the first reply, a session gets a short title that sums up what it's about (like "Fix cart discount total"), instead of the first words of your message. A name you set yourself is never changed, and you can still rename any session.
+- **Folders for sessions.** Click **New folder** above the session list, then use **Move** or drag sessions in. Folders collapse, show how many sessions they hold, and never delete their sessions. Each project, and Cowork, has its own. See [Working with the Agent](Working-with-the-Agent.md).
+
+### What you might notice
+
+- A new session's title changes once, shortly after the first reply.
+- Folders are kept on this computer, not in exports or backups.
+
+---
+
+## v2.0.13
+
+A security release. Update when you can.
+
+### Safer by default
+
+- **Scheduled tasks keep to their connections.** A schedule can only use the connections you ticked for it (web, GitHub, mail). Before, an unticked connection was hidden from the model but could still be used. See [Scheduling Tasks](Scheduling-Tasks.md).
+- **Web fetches ask before reaching your own network.** Fetching an address on your computer or local network (like `localhost`, `192.168.x.x` or cloud metadata addresses) now always asks first, even with Auto-approve on. Redirects are checked too, and fetches stop reading after 5 MB.
+- **Confirm a new SSH device's host key.** Adding a device shows its key fingerprint for you to compare before any password is sent. See [Adding an SSH Device](Adding-an-SSH-Device.md).
+- **Risky shell commands are recognized however they're written.** Commands like `sudo`, shutdown, disk erasing, deleting outside the project, force-pushing and piping a download into a shell always ask, even when wrapped in `bash -c "…"` or chained with `&&`. Everyday commands like `rm -rf node_modules` don't. See [Permissions and Auto-Approve](Permissions-and-Auto-Approve.md).
+- **The GitHub token stays out of shell commands.** Only Obelisk's own git commands get it, so a command the agent runs can't read it. See [Connecting GitHub](Connecting-GitHub.md).
+- **Notes are cleaned more strictly.** Pasted content can't carry hidden HTML into a note.
+
+### Smaller changes
+
+- **Live token count per reply.** The count beside the working line now covers only the reply being written and starts over for the next one. The chat bar keeps the session total.
+- **The database stays a sensible size.** Checkpoints are kept for a session's latest 50 file-changing steps, and token usage history for 400 days. Older entries are removed at startup.
+- **Proton Mail Bridge** works on any loopback address (such as `127.0.0.2`), not only `127.0.0.1`.
+
+### What you might notice
+
+- The agent pushes and pulls with its own git tool and talks to GitHub through its GitHub tool. Running `gh` or `git push` as a shell command no longer uses your connected token.
+- Adding an SSH device has one extra step: confirming its host key.
+- Token totals for sessions older than about a year may be lower than before.
+
+---
+
+[All guides](README.md) · [Downloads](https://github.com/buggs119/Obelisk-Release/releases)

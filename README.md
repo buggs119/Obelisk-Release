@@ -19,6 +19,7 @@
   <a href="https://github.com/buggs119/Obelisk-Release/releases"><strong>Download</strong></a> &middot;
   <a href="#install">Install</a> &middot;
   <a href="#features">Features</a> &middot;
+  <a href="docs/README.md">Guides</a> &middot;
   <a href="#privacy-and-safety">Privacy</a> &middot;
   <a href="#beta-testing">Beta testing</a>
 </p>
@@ -61,6 +62,8 @@ Download the latest version from **[Releases](https://github.com/buggs119/Obelis
 Already running a model server? Obelisk also works with llama-server, LM Studio, Ollama and others that offer an OpenAI-style API.
 
 Obelisk checks for updates when it starts and installs them when you agree. Updates are signed.
+
+Next: [set up a model](docs/Setting-Up-a-Model.md), then [give the agent its first task](docs/Your-First-Task.md). All the how-to guides are in **[docs](docs/README.md)**.
 
 ## Features
 
@@ -164,6 +167,8 @@ Issues are public, so leave out passwords, tokens and private code.
 | A worker doesn't show up | Put both computers on the same private network, and allow Obelisk through the firewall on Windows. |
 | Gmail won't connect | Use an [app password](https://myaccount.google.com/apppasswords), not your normal one. |
 
+More fixes are in [Troubleshooting](docs/Troubleshooting.md), and each version's changes in the [release notes](docs/Release-Notes.md).
+
 ## About this repository
 
-This repository holds the installers and update files; Obelisk's source code isn't public. `latest.json` tells installed copies which version is newest, and `catalog/models.json` is the list of models Setup recommends.
+This repository holds the installers and update files; Obelisk's source code isn't public. The guides are in `docs`. `latest.json` tells installed copies which version is newest, and `catalog/models.json` is the list of models Setup recommends.
