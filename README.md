@@ -1,39 +1,169 @@
-# Zeus
+<p align="center">
+  <img src="assets/logo.png" width="128" alt="Obelisk">
+</p>
 
-Zeus is a desktop coding agent and personal assistant that runs entirely on **local models**, on
-your own computer. Nothing you type is sent to an AI service. It keeps working until the task is
-done.
+<h1 align="center">Obelisk</h1>
 
-This repository has the installers and update files. Download the latest version from
-**[Releases](https://github.com/buggs119/Zeus-Release/releases)**.
+<p align="center">
+  <em>A coding agent and personal assistant that runs on your own computer.</em>
+</p>
+
+<p align="center">
+  <a href="https://github.com/buggs119/Obelisk-Release/releases"><img src="https://img.shields.io/github/v/release/buggs119/Obelisk-Release?include_prereleases&style=flat-square&color=111111&label=beta" alt="Latest beta"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-111111?style=flat-square" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/macOS-Apple%20Silicon-111111?style=flat-square" alt="macOS on Apple Silicon">
+  <img src="https://img.shields.io/badge/models-local-111111?style=flat-square" alt="Runs local models">
+</p>
+
+<p align="center">
+  <a href="https://github.com/buggs119/Obelisk-Release/releases"><strong>Download</strong></a> &middot;
+  <a href="#install">Install</a> &middot;
+  <a href="#features">Features</a> &middot;
+  <a href="#privacy-and-safety">Privacy</a> &middot;
+  <a href="#beta-testing">Beta testing</a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/agent-dark.png">
+    <img src="assets/agent-light.png" width="880" alt="Obelisk fixing a bug: it reads the file, edits it, runs the tests and reports the result, with its task list alongside.">
+  </picture>
+</p>
+
+---
+
+Obelisk is a desktop app with two sides. **Agent** works on your code: it reads and edits files, runs commands and tests, and keeps going until the task is done. **Cowork** helps with everything else: research, writing, planning and email.
+
+Both run on a model on your own hardware. There's no AI subscription and no usage bill, and your code and conversations aren't sent to an AI service.
 
 ## Install
 
-**Windows 10 / 11 (64-bit):** download `Zeus_X.Y.Z_x64-setup.exe` and run it. During setup Zeus
-looks at your graphics card, memory and disk, recommends models that fit, and downloads the model
-and its runtime for you. You can switch between CUDA (NVIDIA), Vulkan and CPU in Settings → Models.
+Download the latest version from **[Releases](https://github.com/buggs119/Obelisk-Release/releases)**.
 
-**macOS (Apple Silicon):** download `Zeus_X.Y.Z_aarch64.dmg` and drag Zeus to Applications. On a
-Mac, Zeus runs its models through [oMLX](https://github.com/jundot/omlx), so install and start oMLX
-first. The app isn't notarized by Apple yet: the first time, right-click Zeus → Open, or run
-`xattr -dr com.apple.quarantine /Applications/Zeus.app` in Terminal.
+| Computer | File |
+|---|---|
+| Windows 10 or 11 (64-bit) | `Obelisk_<version>_x64-setup.exe` |
+| Mac with Apple Silicon (M1 or newer), macOS 13 or later | `Obelisk_<version>_aarch64.dmg` |
 
-Zeus updates itself: it checks for a new version when it starts, and under Settings → Updates.
+### Windows
 
-## What it does
+1. Run the installer. If SmartScreen appears, choose **More info → Run anyway**.
+2. Open Obelisk. Setup checks your graphics card, memory and disk, then recommends models that fit.
+3. Pick a model. Obelisk downloads it with the matching [llama.cpp](https://github.com/ggml-org/llama.cpp) build (CUDA, Vulkan or CPU) and starts it.
 
-- **Agent:** works on code in your projects. Reads and edits files, runs commands and tests, uses
-  git, and keeps going until the job is finished, with checkpoints you can undo.
-- **Assistant:** research, writing, planning, email and notes, plus scheduled tasks that run on
-  their own.
-- **On-screen assistant:** a small helper on your desktop that you can talk to and share your
-  screen with.
-- **Learns as you use it:** remembers your preferences and projects, learns from its own mistakes
-  and from your 👍 / 👎, and gets better over time.
-- **Code graphs:** maps how your code fits together, built locally.
+### Mac
 
-## Files in this repository
+1. Install and start [oMLX](https://github.com/jundot/omlx), which runs the models.
+2. Open the `.dmg` and drag Obelisk to **Applications**.
+3. Open Obelisk. It isn't notarized by Apple yet, so macOS may block it the first time. If so, go to **System Settings → Privacy & Security** and click **Open Anyway**.
+4. In Setup, connect to oMLX and pick a model.
 
-- `latest.json`: tells installed copies of Zeus which version is newest (read by the in-app updater).
-- `catalog/models.json`: the list of recommended models Zeus shows during setup. It's updated here
-  so recommendations can change without a new release.
+Already running a model server? Obelisk also works with llama-server, LM Studio, Ollama and others that offer an OpenAI-style API.
+
+Obelisk checks for updates when it starts and installs them when you agree. Updates are signed.
+
+## Features
+
+### Agent: work on your code
+
+- **Finishes the job.** It works through a task list, runs your project's checks and fixes what fails before it says it's done.
+- **Shows its changes.** You see the exact diff before a file is edited, and can approve it, deny it or ask for something else.
+- **Undoes mistakes.** Files are backed up before each step that changes them, so you can go back.
+- **Plans first when it matters.** For big or unclear tasks, it writes a plan and waits for your approval.
+- **Previews your app.** The Browser tab opens your dev server, and the agent can read the page and its console errors.
+- **Uses git and GitHub.** Clone repositories, push branches, open pull requests, read CI results, and use several accounts at once.
+
+### Code graphs: see how a project fits together
+
+Map a project's files, classes and functions, and what calls what. Graphs are built on your computer without a model, for 11 languages, and the agent can use them to work out what a change might affect.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/graphs-dark.png">
+    <img src="assets/graphs-light.png" width="880" alt="A code graph: communities of related code, the most connected parts and surprising links between areas.">
+  </picture>
+</p>
+
+### Cowork: everything that isn't code
+
+- **Research, write and plan**, with each conversation's files in a folder of its own.
+- **Email.** Read, search, sort and draft in Gmail and Proton Mail. Sending always asks you first.
+- **Voice.** Talk instead of typing. Speech is turned into text on your computer.
+- **Epics.** Save a task with several steps and run it again whenever you need it.
+- **Help with Obelisk itself.** Click **Ask Cowork** on an error and it explains the problem and walks you through the fix.
+
+### Nodes: use all your computers
+
+Pair the computers on your network and run them from one. Open a worker's chats, answer its approvals, use its model from here, or hand it a task and get the work back as a git branch. Connections are encrypted.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/nodes-dark.png">
+    <img src="assets/nodes-light.png" width="880" alt="The Nodes page: paired computers with their hardware, model and current work.">
+  </picture>
+</p>
+
+- **Remote desktop** to a paired Windows or Mac computer, if its user allows it.
+- **Servers.** Let the agent use a computer over SSH, or run a model there with vLLM, llama.cpp or Ollama.
+- **Clusters.** Join several Linux computers with NVIDIA GPUs to run one model that's too big for any of them.
+
+### And the rest
+
+| | |
+|---|---|
+| **Memory** | The Brain keeps your preferences, decisions and project facts. Browse it as a graph, and edit or delete anything. |
+| **Learns from feedback** | Corrections and ratings become short lessons for next time. You can review them or turn this off. |
+| **Schedules** | Run tasks on their own, such as a nightly dependency check or a morning inbox summary. |
+| **Skills and plugins** | Install them from GitHub or npm, in the Claude Code format. |
+| **MCP servers** | Add tools from local MCP servers. |
+| **Devices** | Work with SSH machines and serial boards: Raspberry Pi Pico, Arduino, ESP32 and Flipper Zero. |
+| **Hooks** | Run your own commands around the agent's actions, such as tests that must pass before it can finish. |
+| **Activity** | See token use by day, model and project. |
+| **Backup** | Export your conversations, memories and settings to one file, and import it on another computer. |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.png">
+    <img src="assets/activity-light.png" width="880" alt="The Activity page: tokens used today and over time, a daily heatmap, and usage by model and project.">
+  </picture>
+</p>
+
+## Privacy and safety
+
+- **Models run on your hardware**: this computer, or others you connect to it.
+- **It goes online for specific things**: downloading models and updates, web search and fetching, and the accounts you connect, such as GitHub and email.
+- **Passwords and tokens** stay in your system's credential store, never in settings files or exports.
+- **You choose what needs approval.** By default, reading is allowed, and editing files and running commands ask first.
+- **Some actions always ask**, even with auto-approve on: sending email, `sudo`, force-pushing, erasing disks, and deleting outside the project.
+
+## Beta testing
+
+Obelisk is in beta and changes often. Expect rough edges, and commit your work before giving the agent a big task.
+
+**Where testing helps most right now:**
+
+- Setup on different graphics cards and Macs: did the recommended model fit and run well?
+- Real tasks on your own projects: where did the agent get stuck?
+- Pairing two or more computers with Nodes.
+- Servers and clusters. They're new, and haven't been tried on much hardware yet.
+
+**Found a problem?** [Open an issue](https://github.com/buggs119/Obelisk-Release/issues/new) with:
+
+1. What you did, what you expected and what happened.
+2. The error message, if there was one.
+3. Your Obelisk version, operating system, graphics card and model.
+
+Issues are public, so leave out passwords, tokens and private code.
+
+### Common problems
+
+| Problem | Try this |
+|---|---|
+| The model won't start | On Windows, switch between CUDA, Vulkan and CPU in **Settings → Models → Runtime**. On Mac, check that oMLX is running. |
+| It's slow or runs out of memory | Pick a smaller model in Setup. |
+| A worker doesn't show up | Put both computers on the same private network, and allow Obelisk through the firewall on Windows. |
+| Gmail won't connect | Use an [app password](https://myaccount.google.com/apppasswords), not your normal one. |
+
+## About this repository
+
+This repository holds the installers and update files; Obelisk's source code isn't public. `latest.json` tells installed copies which version is newest, and `catalog/models.json` is the list of models Setup recommends.
