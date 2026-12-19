@@ -33,14 +33,14 @@ If you already run an OpenAI-compatible server (llama-server, LM Studio or Ollam
 
 ## Where it shows
 
-The bottom-left corner shows the model in use. A line under its name shows its state:
+The bottom-left corner shows the model in use. The obelisk above its name shows its state, which is also written under the name:
 
-| Line | Meaning |
+| Obelisk | Meaning |
 |---|---|
-| Solid green | The model is running |
-| Yellow, moving | The model is loading |
-| Red | The model server stopped unexpectedly |
-| Grey dashes | No model is loaded |
+| Gold tip | **Running** |
+| Light climbing it | **Loading** |
+| Red tip | **Stopped**: the model server stopped unexpectedly |
+| Plain stone | **Not loaded** |
 
 ## Related
 - [Using a Worker's Model and Handing Off Work](Using-a-Workers-Model-and-Handing-Off-Work.md) runs a model on another computer.

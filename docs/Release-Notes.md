@@ -4,6 +4,20 @@ What changed in each version, newest first. Obelisk updates itself; see [Updatin
 
 ---
 
+## v2.1.2
+
+### Changed
+
+- **A new look.** Every page is redesigned, in dark and light: quieter surfaces, a new typeface and a slimmer sidebar. Everything works as before; the pages and settings haven't moved.
+- **The obelisk shows your model's state.** At the bottom left, its tip glows gold while a model is running, light climbs it while one loads, and the tip turns red if the model server stopped by itself. The state is also written under it.
+- **Activity is easier to read.** Today's tokens are compared with a usual day, and the past year's heatmap fills the page.
+
+### Fixes
+
+- **Check connections and Retry connection tell you how it went.** Both now show that they're working, then a result on each worker's card with the time: connected and how fast it answered, or why it couldn't connect. Before, a worker that was still offline looked as if nothing had happened. See [Pairing Computers with Nodes](Pairing-Computers-with-Nodes.md#check-or-retry-a-connection).
+
+---
+
 ## v2.1.1
 
 ### New

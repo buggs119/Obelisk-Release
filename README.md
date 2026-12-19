@@ -149,6 +149,7 @@ Obelisk is in beta and changes often. Expect rough edges, and commit your work b
 - Setup on different graphics cards and Macs: did the recommended model fit and run well?
 - Real tasks on your own projects: where did the agent get stuck?
 - Pairing two or more computers with Nodes.
+- The new look in v2.1.2: is anything hard to read, cut off or out of place on your screen?
 - Servers and clusters. They're new, and haven't been tried on much hardware yet.
 
 **Found a problem?** [Open an issue](https://github.com/buggs119/Obelisk-Release/issues/new) with:

@@ -30,8 +30,8 @@ The worker's own permissions still apply.
 
 Obelisk reconnects to workers by itself. To test or hurry it, on the master's **Nodes** page:
 
-- **Check connections** tests every worker at once. Each card shows how long the worker took to answer, or what's wrong.
-- **Retry connection** tries one worker right away. It's on an offline worker's card, and in the "⋯" menu of an online one.
+- **Check connections** tests every worker at once. Each card then shows how long the worker took to answer, or why it couldn't connect, with the time of the check. A summary appears beside the button.
+- **Retry connection** tries one worker right away. It's on an offline worker's card, and in the "⋯" menu of an online one. The result appears on the card.
 
 ## Remote desktop
 

@@ -4,7 +4,7 @@ Obelisk is a desktop coding agent and personal assistant that runs on **local mo
 
 Step-by-step how-to guides. Pick a topic below.
 
-> **Latest: v2.1.1**: check and retry connections on the Nodes page, and CUDA by default on NVIDIA cards. See [Release Notes](Release-Notes.md) for what changed.
+> **Latest: v2.1.2**: a new look across the app, and clear results when you check or retry a Nodes connection. See [Release Notes](Release-Notes.md) for what changed.
 
 ---
 
