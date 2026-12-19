@@ -50,7 +50,7 @@ Download the latest version from **[Releases](https://github.com/buggs119/Obelis
 
 1. Run the installer. If SmartScreen appears, choose **More info → Run anyway**.
 2. Open Obelisk. Setup checks your graphics card, memory and disk, then recommends models that fit.
-3. Pick a model. Obelisk downloads it with the matching [llama.cpp](https://github.com/ggml-org/llama.cpp) build (CUDA, Vulkan or CPU) and starts it.
+3. Pick a model. Obelisk downloads it with the matching [llama.cpp](https://github.com/ggml-org/llama.cpp) build and starts it: CUDA for NVIDIA cards, Vulkan for AMD and Intel, or CPU.
 
 ### Mac
 
@@ -106,6 +106,7 @@ Pair the computers on your network and run them from one. Open a worker's chats,
   </picture>
 </p>
 
+- **Connection checks.** Test every paired computer at once, or retry one that dropped off.
 - **Remote desktop** to a paired Windows or Mac computer, if its user allows it.
 - **Servers.** Let the agent use a computer over SSH, or run a model there with vLLM, llama.cpp or Ollama.
 - **Clusters.** Join several Linux computers with NVIDIA GPUs to run one model that's too big for any of them.
@@ -164,7 +165,7 @@ Issues are public, so leave out passwords, tokens and private code.
 |---|---|
 | The model won't start | On Windows, switch between CUDA, Vulkan and CPU in **Settings → Models → Runtime**. On Mac, check that oMLX is running. |
 | It's slow or runs out of memory | Pick a smaller model in Setup. |
-| A worker doesn't show up | Put both computers on the same private network, and allow Obelisk through the firewall on Windows. |
+| A worker doesn't show up | Click **Retry connection** on its card in Nodes. Put both computers on the same private network, and allow Obelisk through the firewall on Windows. |
 | Gmail won't connect | Use an [app password](https://myaccount.google.com/apppasswords), not your normal one. |
 
 More fixes are in [Troubleshooting](docs/Troubleshooting.md), and each version's changes in the [release notes](docs/Release-Notes.md).

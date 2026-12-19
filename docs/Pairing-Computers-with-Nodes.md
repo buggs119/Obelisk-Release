@@ -26,6 +26,13 @@ From the master, open a worker's card to:
 
 The worker's own permissions still apply.
 
+## Check or retry a connection
+
+Obelisk reconnects to workers by itself. To test or hurry it, on the master's **Nodes** page:
+
+- **Check connections** tests every worker at once. Each card shows how long the worker took to answer, or what's wrong.
+- **Retry connection** tries one worker right away. It's on an offline worker's card, and in the "⋯" menu of an online one.
+
 ## Remote desktop
 
 The master can open a worker's screen in its own remote desktop app.

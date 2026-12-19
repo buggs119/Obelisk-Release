@@ -4,7 +4,7 @@ Obelisk is a desktop coding agent and personal assistant that runs on **local mo
 
 Step-by-step how-to guides. Pick a topic below.
 
-> **Latest: v2.1.0**: servers and compute servers, clusters that run one model on several computers, several GitHub accounts, and Ask Cowork on errors. See [Release Notes](Release-Notes.md) for what changed.
+> **Latest: v2.1.1**: check and retry connections on the Nodes page, and CUDA by default on NVIDIA cards. See [Release Notes](Release-Notes.md) for what changed.
 
 ---
 

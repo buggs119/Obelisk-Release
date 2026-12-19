@@ -4,6 +4,23 @@ What changed in each version, newest first. Obelisk updates itself; see [Updatin
 
 ---
 
+## v2.1.1
+
+### New
+
+- **Check your Nodes connections.** On a master's **Nodes** page, **Check connections** tests every worker at once and shows how long each took to answer, or why it couldn't be reached.
+- **Retry one worker.** An offline worker's card has a **Retry connection** button that tries it right away, at its new address if your router gave it one. For an online worker, it's in the "⋯" menu. See [Pairing Computers with Nodes](Pairing-Computers-with-Nodes.md#check-or-retry-a-connection).
+
+### Changed
+
+- **The rainbow Activity heatmap is gone**, and so is **Settings → Profile → Appearance**, where it was the only option. The heatmap uses the theme's color.
+
+### Fixes
+
+- **NVIDIA graphics cards always get CUDA on Windows.** On a PC that also had integrated graphics, Setup could pick Vulkan or CPU instead. If yours did, open **Settings → Models → Runtime**, pick **Automatic** and click **Switch**.
+
+---
+
 ## v2.1.0
 
 ### New

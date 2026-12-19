@@ -7,6 +7,7 @@ Most error messages have an **Ask Cowork** button. Click it to get an explanatio
 ## The model won't start
 
 - Check the line under the model name in the bottom-left corner: red means the server stopped. Open **Settings → Models** and restart it.
+- On Windows with an NVIDIA card, the runtime should be CUDA. If it isn't, pick **Automatic** under **Settings → Models → Runtime** and click **Switch**.
 - On Windows, try another runtime under **Settings → Models → Runtime** (CUDA, Vulkan or CPU).
 - On Mac, make sure oMLX is running.
 - If the model is too large for your memory, pick a smaller one in Setup.
@@ -33,6 +34,7 @@ Obelisk compacts automatically. To do it now, type `/compact`, or start a new se
 
 ## A worker doesn't show up
 
+- On the master's **Nodes** page, click **Retry connection** on its card. If it still fails, the card says why.
 - Both computers must be on the same private network.
 - On Windows, allow Obelisk through the firewall, and make sure the network isn't set to *Public*.
 - Over a VPN, type the worker's address on the master.

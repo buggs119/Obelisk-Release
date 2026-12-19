@@ -6,7 +6,7 @@ Obelisk does its thinking with a model that runs on your own computer. You pick 
 
 1. When Setup opens, Obelisk scans your graphics card, video memory and RAM.
 2. It lists models ranked for your hardware. The best fit for tool use is marked **Recommended**.
-3. Click a model to download it. Obelisk also downloads a matching llama.cpp build (CUDA, Vulkan or CPU) and starts it for you.
+3. Click a model to download it. Obelisk also downloads a matching llama.cpp build and starts it for you: CUDA for NVIDIA cards, Vulkan for AMD and Intel, or CPU.
 4. When the download finishes, Obelisk runs a short self-test to make sure the model can use tools.
 
 > **Tip:** Downloads resume if they're interrupted, so you can leave Setup open while they finish.
