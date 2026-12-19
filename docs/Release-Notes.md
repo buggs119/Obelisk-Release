@@ -4,6 +4,19 @@ What changed in each version, newest first. Obelisk updates itself; see [Updatin
 
 ---
 
+## v2.1.3
+
+### Changed
+
+- **Everything is a size smaller.** The new look in v2.1.2 made text, buttons and spacing bigger than they needed to be. They're now about 14% smaller, and the sidebar is narrower, so more fits on the screen.
+- **A smaller obelisk.** It's a little over half the size, and only its tip lights up. It still shows your model's state: gold when running, a band of light climbing it while loading, red if the server stopped.
+
+### Fixes
+
+- The filter box on the **Graphs** page no longer shrinks to almost nothing in a small window.
+
+---
+
 ## v2.1.2
 
 ### Changed
