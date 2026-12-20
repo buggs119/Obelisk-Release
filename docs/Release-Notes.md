@@ -4,6 +4,20 @@ What changed in each version, newest first. Obelisk updates itself; see [Updatin
 
 ---
 
+## v2.1.4
+
+### Changed
+
+- **Switch oMLX models from the chat (Mac).** Click the model's name under the message box and pick any model oMLX has. It's no longer a trip to Settings. See [Setting Up a Model](Setting-Up-a-Model.md#change-the-model-later).
+- **A lighter look.** Text, headings and buttons use thinner lettering, and the sidebar icons have finer lines.
+
+### Fixes
+
+- **Mac: "Model not found" after changing models in oMLX.** Obelisk kept asking for the model you'd picked earlier even when oMLX no longer had it, so every message failed. Now it checks before each task. If oMLX has only one chat model, Obelisk switches to it and says so in the chat. If there are several, it asks you to pick one.
+- On Mac, the status no longer says **Running** when the chosen model isn't in oMLX.
+
+---
+
 ## v2.1.3
 
 ### Changed

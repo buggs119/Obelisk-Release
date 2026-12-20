@@ -57,7 +57,7 @@ Download the latest version from **[Releases](https://github.com/buggs119/Obelis
 1. Install and start [oMLX](https://github.com/jundot/omlx), which runs the models.
 2. Open the `.dmg` and drag Obelisk to **Applications**.
 3. Open Obelisk. It isn't notarized by Apple yet, so macOS may block it the first time. If so, go to **System Settings → Privacy & Security** and click **Open Anyway**.
-4. In Setup, connect to oMLX and pick a model.
+4. In Setup, connect to oMLX and pick a model. To switch later, click the model's name under the message box.
 
 Already running a model server? Obelisk also works with llama-server, LM Studio, Ollama and others that offer an OpenAI-style API.
 
@@ -149,6 +149,7 @@ Obelisk is in beta and changes often. Expect rough edges, and commit your work b
 - Setup on different graphics cards and Macs: did the recommended model fit and run well?
 - Real tasks on your own projects: where did the agent get stuck?
 - Pairing two or more computers with Nodes.
+- On a Mac: switching, adding and deleting models in oMLX while Obelisk is open.
 - The new look: is anything hard to read, too big, too small or cut off on your screen?
 - Servers and clusters. They're new, and haven't been tried on much hardware yet.
 
@@ -165,6 +166,7 @@ Issues are public, so leave out passwords, tokens and private code.
 | Problem | Try this |
 |---|---|
 | The model won't start | On Windows, switch between CUDA, Vulkan and CPU in **Settings → Models → Runtime**. On Mac, check that oMLX is running. |
+| "Model not found" on a Mac | Update to v2.1.4 or later, then click the model's name under the message box and pick one that oMLX has. |
 | It's slow or runs out of memory | Pick a smaller model in Setup. |
 | A worker doesn't show up | Click **Retry connection** on its card in Nodes. Put both computers on the same private network, and allow Obelisk through the firewall on Windows. |
 | Gmail won't connect | Use an [app password](https://myaccount.google.com/apppasswords), not your normal one. |

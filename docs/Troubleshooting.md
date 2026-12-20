@@ -10,6 +10,7 @@ Most error messages have an **Ask Cowork** button. Click it to get an explanatio
 - On Windows with an NVIDIA card, the runtime should be CUDA. If it isn't, pick **Automatic** under **Settings → Models → Runtime** and click **Switch**.
 - On Windows, try another runtime under **Settings → Models → Runtime** (CUDA, Vulkan or CPU).
 - On Mac, make sure oMLX is running.
+- On Mac, if it says oMLX doesn't have the model any more, click the model's name under the message box and pick another, or download it again in oMLX.
 - If the model is too large for your memory, pick a smaller one in Setup.
 
 ## The agent stopped to explain it's blocked

@@ -4,7 +4,7 @@ Obelisk is a desktop coding agent and personal assistant that runs on **local mo
 
 Step-by-step how-to guides. Pick a topic below.
 
-> **Latest: v2.1.3**: smaller text, buttons and spacing, so more fits on the screen. v2.1.2 brought a new look across the app. See [Release Notes](Release-Notes.md) for what changed.
+> **Latest: v2.1.4**: fixes "Model not found" on Mac after changing models in oMLX, lets you switch oMLX models from the chat, and lightens the look. See [Release Notes](Release-Notes.md) for what changed.
 
 ---
 
