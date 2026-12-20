@@ -4,6 +4,16 @@ What changed in each version, newest first. Obelisk updates itself; see [Updatin
 
 ---
 
+## v2.1.5
+
+### Fixes
+
+- **The model status at the bottom left follows the chat you have open.** It shows the model that session uses, the computer it runs on and whether it's running. Before, it kept naming a worker's model even after you'd set the session to run on this computer.
+- In Cowork, the status shows Cowork's own model if you've given it one.
+- On Mac, the status notices within about 15 seconds when oMLX starts, stops or loses the model.
+
+---
+
 ## v2.1.4
 
 ### Changed

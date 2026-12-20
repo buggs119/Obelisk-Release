@@ -7,7 +7,7 @@ Once computers are [paired](Pairing-Computers-with-Nodes.md), the master can bor
 1. On the master, open **Nodes**.
 2. On the worker's card, click **Use here** next to its model.
 
-The agent on the master now runs on the worker's model. The chat bar and the bottom-left corner show the model with the worker's name, such as `qwen4-35b-a3b · desktop-pc`.
+The agent on the master now runs on the worker's model. The chat bar and the bottom-left corner show the model with the worker's name, such as `qwen4-35b-a3b · desktop-pc`. If you set a session to run somewhere else, both show that computer's model while the session is open.
 
 To switch back, click **Stop using** on the worker's card.
 

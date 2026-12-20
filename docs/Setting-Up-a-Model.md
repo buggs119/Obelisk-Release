@@ -34,7 +34,7 @@ If you already run an OpenAI-compatible server (llama-server, LM Studio or Ollam
 
 ## Where it shows
 
-The bottom-left corner shows the model in use. The obelisk above its name shows its state, which is also written under the name:
+The bottom-left corner shows the model the open chat uses, and the computer it runs on if that's a worker. On other pages, it shows the last chat's. The obelisk above its name shows its state, which is also written under the name:
 
 | Obelisk | Meaning |
 |---|---|

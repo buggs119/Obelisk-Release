@@ -4,7 +4,7 @@ Obelisk is a desktop coding agent and personal assistant that runs on **local mo
 
 Step-by-step how-to guides. Pick a topic below.
 
-> **Latest: v2.1.4**: fixes "Model not found" on Mac after changing models in oMLX, lets you switch oMLX models from the chat, and lightens the look. See [Release Notes](Release-Notes.md) for what changed.
+> **Latest: v2.1.5**: the model status at the bottom left now follows the chat you have open. v2.1.4 fixed "Model not found" on Mac after changing models in oMLX. See [Release Notes](Release-Notes.md) for what changed.
 
 ---
 
