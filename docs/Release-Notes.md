@@ -4,6 +4,14 @@ What changed in each version, newest first. Obelisk updates itself; see [Updatin
 
 ---
 
+## v2.1.7
+
+### Changed
+
+- **A compact Activity page.** It's a short summary now: four small figures in a row (today, the last 7 days, all time and your streak), a year of days in small squares that stay the same size in any window, and thin bars by model and project. It no longer stretches across a wide window.
+
+---
+
 ## v2.1.6
 
 ### Changed

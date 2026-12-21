@@ -128,7 +128,7 @@ Pair the computers on your network and run them from one. Open a worker's chats,
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.png">
-    <img src="assets/activity-light.png" width="880" alt="The Activity page: tokens used today and over time, a daily heatmap, and usage by model and project.">
+    <img src="assets/activity-light.png" width="880" alt="The Activity page: tokens used today, this week and in all, a year of daily use, and usage by model and project.">
   </picture>
 </p>
 
