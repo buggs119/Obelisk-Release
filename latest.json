@@ -1,23 +1,23 @@
 {
-  "version": "2.1.6",
-  "notes": "Obelisk v2.1.6. See https://github.com/buggs119/Obelisk-Release/releases/tag/v2.1.6",
-  "pub_date": "2026-12-21T20:49:52Z",
+  "version": "2.1.7",
+  "notes": "Obelisk v2.1.7. See https://github.com/buggs119/Obelisk-Release/releases/tag/v2.1.7",
+  "pub_date": "2026-12-21T22:36:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUZQQWdGQzFvNHlrbkJ4MFh5c0pYcXVQMDVMdEszOUtVejJHNmhZaTRWeGptQ3hhdVNwNkl3QmthajdLeTk5bWIzcXNsTXd5SG9KOWlqS1RKRFkyMmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg2MDc0CWZpbGU6T2JlbGlza18yLjEuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjYKalI1VVlvckdINVhrWER2QVlmcE1pbmZWb3dSUjE1TG5xZTVDdVhBYmJZL1NML1NZNTV0TGVWR3QxMjBOaHE3L2hyMUFIWi9lbjkzeXZld0hFeHprQXc9PQo=",
-      "url": "https://github.com/buggs119/Obelisk-Release/releases/download/v2.1.6/Obelisk_2.1.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUlsRmdIMm9vVGNab25VeVRUcVRkdWJmM3NPSzQ2Y090Z25hK0o4MDZFRnJJcUhaK2pOK3c3QzR2akkvRE03UUF1YThxbytJR1JFd01GT29QcWkxL1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODkyNDY3CWZpbGU6T2JlbGlza18yLjEuN194NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjcKdXJOUDMwdi9RL2F2QmpXWkZGa3o2b1dtbXd5MlNxNytndEtQalNkQW1xMEk0L0w1bElTcG8vU0o2Tnd3NFk2YlFnVURBUkV6RXVZbmpWSmloT0hwQUE9PQo=",
+      "url": "https://github.com/buggs119/Obelisk-Release/releases/download/v2.1.7/Obelisk_2.1.7_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUZQQWdGQzFvNHlrbkJ4MFh5c0pYcXVQMDVMdEszOUtVejJHNmhZaTRWeGptQ3hhdVNwNkl3QmthajdLeTk5bWIzcXNsTXd5SG9KOWlqS1RKRFkyMmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg2MDc0CWZpbGU6T2JlbGlza18yLjEuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjYKalI1VVlvckdINVhrWER2QVlmcE1pbmZWb3dSUjE1TG5xZTVDdVhBYmJZL1NML1NZNTV0TGVWR3QxMjBOaHE3L2hyMUFIWi9lbjkzeXZld0hFeHprQXc9PQo=",
-      "url": "https://github.com/buggs119/Obelisk-Release/releases/download/v2.1.6/Obelisk_2.1.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUlsRmdIMm9vVGNab25VeVRUcVRkdWJmM3NPSzQ2Y090Z25hK0o4MDZFRnJJcUhaK2pOK3c3QzR2akkvRE03UUF1YThxbytJR1JFd01GT29QcWkxL1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODkyNDY3CWZpbGU6T2JlbGlza18yLjEuN194NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjcKdXJOUDMwdi9RL2F2QmpXWkZGa3o2b1dtbXd5MlNxNytndEtQalNkQW1xMEk0L0w1bElTcG8vU0o2Tnd3NFk2YlFnVURBUkV6RXVZbmpWSmloT0hwQUE9PQo=",
+      "url": "https://github.com/buggs119/Obelisk-Release/releases/download/v2.1.7/Obelisk_2.1.7_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUFnMndHdXpEOVlGVFA1bmx6N2UvSXVkOGpjb05vaUtSbHhOSjBOTFI0SmRjQ21penZoYnhCb0Urd2pUSFVGbzBQbkUyRXVaQ0NyT3FGUE1XWUtuVXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg1Mjc3CWZpbGU6T2JlbGlzay5hcHAudGFyLmd6CXZlcnNpb246Mi4xLjYKSitKU05RbXIxS0xtOGxhOXc3WnkyeTBITEFSdkhSZy92Wk45cWZIemROSXRSeWl6T2NJZGZ3QXFtSmdnc3Bwd3J0Nm9GY0xOdi9vaUViTTRSNUlIRFE9PQo=",
-      "url": "https://github.com/buggs119/Obelisk-Release/releases/download/v2.1.6/Obelisk_2.1.6_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUxCelA3R0tEWFduUFpmclBLd3N3NStTcXhvNXJqcE1Jemx6MVhnNWpGNXU4bDFKU0x2Z1V4RG9lSEc5R2dabWNHaXlTNThwY2hXY3oySGFJTXZCV0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODkxMzg4CWZpbGU6T2JlbGlzay5hcHAudGFyLmd6CXZlcnNpb246Mi4xLjcKWjU2bUE5TGF0bG9MM1k3MWFBRFpoMGR4SkhyNTRSc3hxZTUyNTRJaGloVnpoQUlTeHBTYmN1c1dvdjI4T09SbkNvNHUyOFRWTUxXdFAxc3djT2ZVQWc9PQo=",
+      "url": "https://github.com/buggs119/Obelisk-Release/releases/download/v2.1.7/Obelisk_2.1.7_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUFnMndHdXpEOVlGVFA1bmx6N2UvSXVkOGpjb05vaUtSbHhOSjBOTFI0SmRjQ21penZoYnhCb0Urd2pUSFVGbzBQbkUyRXVaQ0NyT3FGUE1XWUtuVXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg1Mjc3CWZpbGU6T2JlbGlzay5hcHAudGFyLmd6CXZlcnNpb246Mi4xLjYKSitKU05RbXIxS0xtOGxhOXc3WnkyeTBITEFSdkhSZy92Wk45cWZIemROSXRSeWl6T2NJZGZ3QXFtSmdnc3Bwd3J0Nm9GY0xOdi9vaUViTTRSNUlIRFE9PQo=",
-      "url": "https://github.com/buggs119/Obelisk-Release/releases/download/v2.1.6/Obelisk_2.1.6_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURU9SS2hVNlUzYUxCelA3R0tEWFduUFpmclBLd3N3NStTcXhvNXJqcE1Jemx6MVhnNWpGNXU4bDFKU0x2Z1V4RG9lSEc5R2dabWNHaXlTNThwY2hXY3oySGFJTXZCV0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODkxMzg4CWZpbGU6T2JlbGlzay5hcHAudGFyLmd6CXZlcnNpb246Mi4xLjcKWjU2bUE5TGF0bG9MM1k3MWFBRFpoMGR4SkhyNTRSc3hxZTUyNTRJaGloVnpoQUlTeHBTYmN1c1dvdjI4T09SbkNvNHUyOFRWTUxXdFAxc3djT2ZVQWc9PQo=",
+      "url": "https://github.com/buggs119/Obelisk-Release/releases/download/v2.1.7/Obelisk_2.1.7_aarch64.app.tar.gz"
     }
   }
 }
