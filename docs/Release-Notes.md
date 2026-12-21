@@ -4,6 +4,17 @@ What changed in each version, newest first. Obelisk updates itself; see [Updatin
 
 ---
 
+## v2.1.6
+
+### Changed
+
+- **A simpler look.** The interface goes back to its earlier, plainer style and trims it further: fewer lines and boxes, thinner text, labels beside the sidebar icons, and everything slightly smaller. Light and dark both have a faint purple tint.
+- **A status bar for the model.** At the bottom left, a thin line under the model's name replaces the obelisk: green when running, yellow while loading, red if the server stopped, dashed when no model is loaded. See [Setting Up a Model](Setting-Up-a-Model.md#where-it-shows).
+
+Nothing moved, and every feature works as before.
+
+---
+
 ## v2.1.5
 
 ### Fixes

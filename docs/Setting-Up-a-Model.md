@@ -34,14 +34,14 @@ If you already run an OpenAI-compatible server (llama-server, LM Studio or Ollam
 
 ## Where it shows
 
-The bottom-left corner shows the model the open chat uses, and the computer it runs on if that's a worker. On other pages, it shows the last chat's. The obelisk above its name shows its state, which is also written under the name:
+The bottom-left corner shows the model the open chat uses, and the computer it runs on if that's a worker. On other pages, it shows the last chat's. The line under its name shows its state, which is also written below it:
 
-| Obelisk | Meaning |
+| Line | Meaning |
 |---|---|
-| Gold tip | **Running** |
-| Light climbing it | **Loading** |
-| Red tip | **Stopped**: the model server stopped unexpectedly |
-| Plain stone | **Not loaded**. On Mac, this can also mean oMLX no longer has the chosen model |
+| Green | **Running** |
+| Moving yellow | **Loading** |
+| Red | **Stopped**: the model server stopped unexpectedly |
+| Grey dashes | **Not loaded**. On Mac, this can also mean oMLX no longer has the chosen model |
 
 ## If you delete or replace a model in oMLX
 

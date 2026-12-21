@@ -6,7 +6,7 @@ Most error messages have an **Ask Cowork** button. Click it to get an explanatio
 
 ## The model won't start
 
-- Check the obelisk in the bottom-left corner: a red tip means the server stopped. Open **Settings → Models** and restart it.
+- Check the line under the model's name in the bottom-left corner: red means the server stopped. Open **Settings → Models** and restart it.
 - On Windows with an NVIDIA card, the runtime should be CUDA. If it isn't, pick **Automatic** under **Settings → Models → Runtime** and click **Switch**.
 - On Windows, try another runtime under **Settings → Models → Runtime** (CUDA, Vulkan or CPU).
 - On Mac, make sure oMLX is running.

@@ -150,7 +150,7 @@ Obelisk is in beta and changes often. Expect rough edges, and commit your work b
 - Real tasks on your own projects: where did the agent get stuck?
 - Pairing two or more computers with Nodes.
 - On a Mac: switching, adding and deleting models in oMLX while Obelisk is open.
-- The new look: is anything hard to read, too big, too small or cut off on your screen?
+- The simpler look (v2.1.6): is anything hard to read, too faint or cut off, in light or dark?
 - Servers and clusters. They're new, and haven't been tried on much hardware yet.
 
 **Found a problem?** [Open an issue](https://github.com/buggs119/Obelisk-Release/issues/new) with:
