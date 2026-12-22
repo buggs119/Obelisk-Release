@@ -33,6 +33,10 @@ Below the message box:
 | **Tokens** | The total tokens this session has used. Hover to see how many were read and written. Usage history is kept for 400 days. |
 | **Context meter** | How full the model's context is. Click it for details. |
 
+## Copying commands
+
+When you need to run a command yourself, the agent puts it in a code block of its own. Click the copy button in the block's corner to copy it.
+
 ## While it works
 
 - The status line shows what it's doing, with a live count of the tokens in the reply it's writing. The count starts over for each reply.

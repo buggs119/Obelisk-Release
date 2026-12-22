@@ -94,6 +94,7 @@ Map a project's files, classes and functions, and what calls what. Graphs are bu
 - **Voice.** Talk instead of typing. Speech is turned into text on your computer.
 - **Epics.** Save a task with several steps and run it again whenever you need it.
 - **Help with Obelisk itself.** Click **Ask Cowork** on an error and it explains the problem and walks you through the fix.
+- **Send to Agent.** When research turns into code, Cowork writes up the task and hands it to a new Agent session in the project you pick.
 
 ### Nodes: use all your computers
 
@@ -120,7 +121,7 @@ Pair the computers on your network and run them from one. Open a worker's chats,
 | **Schedules** | Run tasks on their own, such as a nightly dependency check or a morning inbox summary. |
 | **Skills and plugins** | Install them from GitHub or npm, in the Claude Code format. |
 | **MCP servers** | Add tools from local MCP servers. |
-| **Devices** | Work with SSH machines and serial boards: Raspberry Pi Pico, Arduino, ESP32 and Flipper Zero. |
+| **Devices** | Work with SSH machines and serial boards: Raspberry Pi Pico, Arduino, ESP32 and Flipper Zero. **Send to Agent** starts a session that already knows the device. |
 | **Hooks** | Run your own commands around the agent's actions, such as tests that must pass before it can finish. |
 | **Activity** | See token use by day, model and project. |
 | **Backup** | Export your conversations, memories and settings to one file, and import it on another computer. |

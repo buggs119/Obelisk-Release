@@ -4,7 +4,7 @@ Obelisk is a desktop coding agent and personal assistant that runs on **local mo
 
 Step-by-step how-to guides. Pick a topic below.
 
-> **Latest: v2.1.7**: a compact Activity page. v2.1.6 brought a simpler look with a faint purple tint. See [Release Notes](Release-Notes.md) for what changed.
+> **Latest: v2.1.8**: Send to Agent from Cowork and from Devices, and a copy button on commands. See [Release Notes](Release-Notes.md) for what changed.
 
 ---
 

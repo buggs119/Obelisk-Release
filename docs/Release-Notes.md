@@ -4,6 +4,20 @@ What changed in each version, newest first. Obelisk updates itself; see [Updatin
 
 ---
 
+## v2.1.8
+
+### New
+
+- **Send to Agent from Cowork.** When a Cowork conversation turns to changing code in one of your projects, Cowork writes up the task for the Agent and shows it as a **Send to Agent** card. Every Cowork reply also has a **Send to Agent** button. Edit the task if you like, pick the project and send it: Agent opens in that project and starts a new session working on it. See [Using Cowork](Using-Cowork.md#send-work-to-the-agent).
+- **Send to Agent from Devices.** A serial board, a USB device or an SSH device has a **Send to Agent** button. It fills in what the Agent needs to know about the device; you add what you want to do (read its files, reverse engineer it, mod it), pick the project and send it. See [Using Serial Boards](Using-Serial-Boards.md#send-it-to-the-agent).
+- **Copy commands in one click.** Code blocks in Agent and Cowork replies have a copy button in their corner. When you need to run a command yourself, the assistant puts it in a block of its own.
+
+### Fixed
+
+- A new session's first message could disappear from the screen while it loaded.
+
+---
+
 ## v2.1.7
 
 ### Changed

@@ -37,6 +37,8 @@ Obelisk remembers the key. If it ever changes, Obelisk refuses to connect and te
 
 Ask the agent to run commands or copy files on the device by name. It asks before running commands on a device unless you allow that in **Settings → Permissions**. Reading and copying files from the device user's home folder doesn't ask; anywhere else on the device asks, like running a command.
 
+To start a session about the device, open it in **Devices** and click **Send to Agent**. The card already says which device it is and how to reach it; add what you want to do, pick the project and send it.
+
 ## Related
 - [Using Serial Boards](Using-Serial-Boards.md)
 

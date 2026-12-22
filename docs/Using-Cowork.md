@@ -21,6 +21,12 @@ Each Cowork session works in a folder of its own (by default `Documents/Obelisk 
 
 Error messages in Obelisk have an **Ask Cowork** button. It opens a new Cowork chat with the error and where it appeared already typed in; add anything you want and send it. Cowork checks Obelisk's state (the model, MCP servers, accounts, Nodes), explains the error and walks you through the fix, then checks that it worked. It can't change your settings itself, and it never asks for passwords or tokens.
 
+## Send work to the Agent
+
+Cowork doesn't change your code itself, but it can hand the work to the Agent. When a conversation turns to changing code in one of your projects (for example, to use what you just researched), Cowork writes up the task and shows a **Send to Agent** card. You can also click **Send to Agent** under any Cowork reply; the card then holds your question and that reply.
+
+On the card, edit the task if you want, pick the project and click **Send to Agent**. Obelisk opens Agent in that project and starts a new session with the task as its first message.
+
 ## Its own memory
 
 Cowork has a memory separate from the coding agent's. Typing `/remember` in Cowork saves to Cowork memory. See [Managing Memory in the Brain](Managing-Memory-in-the-Brain.md).
