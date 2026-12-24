@@ -22,7 +22,7 @@ Good tasks say **what** you want and **how you'll know it's done**.
 ## 4. Watch it work
 
 - The pyramid animation and a short status line show what the agent is doing, with a live count of the tokens it's writing.
-- Tool cards show each file it reads, command it runs and change it makes. Click a card to expand it.
+- A timeline shows each file it reads, command it runs and change it makes. Click a step to see its output.
 - Larger tasks get a todo list.
 
 ## 5. Approve or adjust

@@ -73,6 +73,7 @@ Next: [set up a model](docs/Setting-Up-a-Model.md), then [give the agent its fir
 - **Shows its changes.** You see the exact diff before a file is edited, and can approve it, deny it or ask for something else.
 - **Undoes mistakes.** Files are backed up before each step that changes them, so you can go back.
 - **Takes your next message early.** Write it while Obelisk is still working, in Agent or Cowork, and it goes when the current task finishes.
+- **Answers questions.** Ask about the work at any time. It answers without restarting the task.
 - **Plans first when it matters.** For big or unclear tasks, it writes a plan and waits for your approval.
 - **Previews your app.** The Browser tab opens your dev server, and the agent can read the page and its console errors.
 - **Uses git and GitHub.** Clone repositories, push branches, open pull requests, read CI results, and use several accounts at once.
@@ -152,10 +153,11 @@ Obelisk is in beta and changes often. Expect rough edges, and commit your work b
 - Setup on different graphics cards and Macs: did the recommended model fit and run well?
 - Real tasks on your own projects: where did the agent get stuck?
 - Pairing two or more computers with Nodes.
-- Two models on one worker (new in v2.1.9), above all two that don't fit in its graphics memory together: do they take turns, and does every reply finish?
-- Queued messages (new in v2.1.9): do they go in order when a task ends?
+- Two models on one worker (since v2.1.9), above all two that don't fit in its graphics memory together: do they take turns, and does every reply finish?
+- Queued messages (since v2.1.9): do they go in order when a task ends?
 - On a Mac: switching, adding and deleting models in oMLX while Obelisk is open.
-- The simpler look (v2.1.6): is anything hard to read, too faint or cut off, in light or dark?
+- The new look (v2.1.10): is anything hard to read, too faint or cut off, in light or dark?
+- Questions after a task (v2.1.10): does the agent answer and stop, with the model you use?
 - Servers and clusters. They're new, and haven't been tried on much hardware yet.
 
 **Found a problem?** [Open an issue](https://github.com/buggs119/Obelisk-Release/issues/new) with:

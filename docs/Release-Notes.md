@@ -4,6 +4,20 @@ What changed in each version, newest first. Obelisk updates itself; see [Updatin
 
 ---
 
+## v2.1.10
+
+### Changed
+
+- **A new look.** The sidebar and the tabs at the top form a darker frame around one lighter page. Greys are neutral, with a single violet for the main button and anything live, and there's a new typeface. In a chat, the agent's steps are a simple timeline instead of grey bars; click a step to see its output. Menus, tabs and pages move gently, unless your system is set to reduce motion. Nothing moved, and every feature works as before.
+
+### Fixed
+
+- **A question gets an answer.** Asking something after a task could send the agent back to work on it. Now it answers and stops. To pick up unfinished work, say "continue". See [Working with the Agent](Working-with-the-Agent.md#ask-a-question).
+- **Ignored suggestions.** The last letters of a suggested message could stay on screen after what you typed. A suggestion for an earlier reply no longer appears after you've sent your next message.
+- **To-do checkmarks** are centered in their circles.
+
+---
+
 ## v2.1.9
 
 ### New

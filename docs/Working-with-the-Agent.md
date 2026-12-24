@@ -33,6 +33,19 @@ Below the message box:
 | **Tokens** | The total tokens this session has used. Hover to see how many were read and written. Usage history is kept for 400 days. |
 | **Context meter** | How full the model's context is. Click it for details. |
 
+## Suggested messages
+
+When a task finishes, the empty message box may show a suggested next message in grey. Press **Tab** or the right arrow key to use it, or just type your own.
+
+## Ask a question
+
+You can ask about the work at any time, such as "Why did you use a map there?" The agent answers and stops: it doesn't go back to the task or its to-do list. It may still read files to find the answer.
+
+- To pick up unfinished work, say "continue" or "finish the rest".
+- To have something changed, say so: "Can you make the header blue?" counts as a task.
+
+It works the same in Cowork.
+
 ## Copying commands
 
 When you need to run a command yourself, the agent puts it in a code block of its own. Click the copy button in the block's corner to copy it.

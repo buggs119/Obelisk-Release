@@ -4,7 +4,7 @@ Obelisk is a desktop coding agent and personal assistant that runs on **local mo
 
 Step-by-step how-to guides. Pick a topic below.
 
-> **Latest: v2.1.9**: queue messages while Obelisk works, use several models from one worker, and a bigger message box. See [Release Notes](Release-Notes.md) for what changed.
+> **Latest: v2.1.10**: a new look, and questions after a task get an answer instead of restarting the work. See [Release Notes](Release-Notes.md) for what changed.
 
 ---
 
