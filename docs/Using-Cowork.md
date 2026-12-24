@@ -11,6 +11,8 @@ You can sort Cowork sessions into folders in the sidebar the same way as Agent s
 
 Each Cowork session works in a folder of its own (by default `Documents/Obelisk Cowork`), where it keeps any files it makes.
 
+You can send your next message while Cowork is still working; it goes when the current task finishes. See [Queue messages](Working-with-the-Agent.md#queue-messages).
+
 ## What it can do
 
 - Research and summarize, using web search when allowed.
@@ -33,7 +35,7 @@ Cowork has a memory separate from the coding agent's. Typing `/remember` in Cowo
 
 ## Its own model
 
-You can give Cowork a different model under **Settings → Models → Assistant model**.
+You can give Cowork a different model under **Settings → Models → Assistant model**. With paired computers, Cowork can also use a model on a worker; see [Using a Worker's Model and Handing Off Work](Using-a-Workers-Model-and-Handing-Off-Work.md#choose-among-a-workers-models).
 
 ## Personality
 

@@ -72,6 +72,7 @@ Next: [set up a model](docs/Setting-Up-a-Model.md), then [give the agent its fir
 - **Finishes the job.** It works through a task list, runs your project's checks and fixes what fails before it says it's done.
 - **Shows its changes.** You see the exact diff before a file is edited, and can approve it, deny it or ask for something else.
 - **Undoes mistakes.** Files are backed up before each step that changes them, so you can go back.
+- **Takes your next message early.** Write it while Obelisk is still working, in Agent or Cowork, and it goes when the current task finishes.
 - **Plans first when it matters.** For big or unclear tasks, it writes a plan and waits for your approval.
 - **Previews your app.** The Browser tab opens your dev server, and the agent can read the page and its console errors.
 - **Uses git and GitHub.** Clone repositories, push branches, open pull requests, read CI results, and use several accounts at once.
@@ -103,10 +104,11 @@ Pair the computers on your network and run them from one. Open a worker's chats,
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/nodes-dark.png">
-    <img src="assets/nodes-light.png" width="880" alt="The Nodes page: paired computers with their hardware, model and current work.">
+    <img src="assets/nodes-light.png" width="880" alt="The Nodes page: paired computers with their hardware, models and current work, with one model chosen for the Agent and another for Cowork.">
   </picture>
 </p>
 
+- **Several models per computer.** Use one model for coding and another for Cowork from the same worker. Each loads when it's called, and models that don't fit in memory together take turns.
 - **Connection checks.** Test every paired computer at once, or retry one that dropped off.
 - **Remote desktop** to a paired Windows or Mac computer, if its user allows it.
 - **Servers.** Let the agent use a computer over SSH, or run a model there with vLLM, llama.cpp or Ollama.
@@ -150,6 +152,8 @@ Obelisk is in beta and changes often. Expect rough edges, and commit your work b
 - Setup on different graphics cards and Macs: did the recommended model fit and run well?
 - Real tasks on your own projects: where did the agent get stuck?
 - Pairing two or more computers with Nodes.
+- Two models on one worker (new in v2.1.9), above all two that don't fit in its graphics memory together: do they take turns, and does every reply finish?
+- Queued messages (new in v2.1.9): do they go in order when a task ends?
 - On a Mac: switching, adding and deleting models in oMLX while Obelisk is open.
 - The simpler look (v2.1.6): is anything hard to read, too faint or cut off, in light or dark?
 - Servers and clusters. They're new, and haven't been tried on much hardware yet.
@@ -170,6 +174,7 @@ Issues are public, so leave out passwords, tokens and private code.
 | "Model not found" on a Mac | Update to v2.1.4 or later, then click the model's name under the message box and pick one that oMLX has. |
 | It's slow or runs out of memory | Pick a smaller model in Setup. |
 | A worker doesn't show up | Click **Retry connection** on its card in Nodes. Put both computers on the same private network, and allow Obelisk through the firewall on Windows. |
+| A worker shows only one of its models | Update Obelisk to v2.1.9 or later on both computers. |
 | Gmail won't connect | Use an [app password](https://myaccount.google.com/apppasswords), not your normal one. |
 
 More fixes are in [Troubleshooting](docs/Troubleshooting.md), and each version's changes in the [release notes](docs/Release-Notes.md).

@@ -40,8 +40,19 @@ When you need to run a command yourself, the agent puts it in a code block of it
 ## While it works
 
 - The status line shows what it's doing, with a live count of the tokens in the reply it's writing. The count starts over for each reply.
-- Send **Stop** to end the turn. You can still type `/remember` while it runs.
+- Click **Stop** to end the turn. You can still type `/remember` while it runs.
+- You can write your next message right away. See [Queue messages](#queue-messages).
 - If the agent gets stuck repeating the same step, Obelisk turns it around. If it's truly blocked, it stops and explains what's wrong and what you can do.
+
+## Queue messages
+
+You don't have to wait for Obelisk to finish. Send a message while it's working and it waits in a list above the message box. When the current task ends, the first message in the list goes, then the next one after that.
+
+- **Edit** puts a waiting message back in the message box. **Remove** drops it.
+- If you stop the task, or it ends with an error, waiting messages stay in the list. Click **Send now** when you're ready.
+- It works in Agent, in Cowork and in a worker's chats.
+
+> **Note:** Waiting messages aren't saved. Closing Obelisk loses them.
 
 ## Thinking effort
 

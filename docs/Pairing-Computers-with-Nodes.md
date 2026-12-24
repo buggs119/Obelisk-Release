@@ -20,7 +20,7 @@ The connection is encrypted and tied to each computer's own key.
 From the master, open a worker's card to:
 
 - Read and continue its Agent and Cowork chats, and answer its approvals.
-- Choose, download and delete its models.
+- Choose, download and delete its models. It can keep several and load each one when it's called; see [Using a Worker's Model and Handing Off Work](Using-a-Workers-Model-and-Handing-Off-Work.md#choose-among-a-workers-models).
 - Manage its accounts, skills and plugins (**Manage**). Passwords and tokens stay on the worker.
 - Update it to the latest Obelisk.
 

@@ -4,6 +4,19 @@ What changed in each version, newest first. Obelisk updates itself; see [Updatin
 
 ---
 
+## v2.1.9
+
+### New
+
+- **Queue messages.** Write and send your next message while Obelisk is still working. It waits above the message box, where you can edit or remove it, and goes when the current task finishes. See [Working with the Agent](Working-with-the-Agent.md#queue-messages).
+- **Several models on one worker**. The **Nodes** page now shows every model downloaded on a worker. Choose one for the Agent and another for Cowork, or pick one for a single chat, all from the same worker. Under **Manage**, you can download more without changing what the worker itself uses. A model loads only when it's called; models that don't fit in memory together take turns. Update Obelisk on both computers to use it. See [Using a Worker's Model and Handing Off Work](Using-a-Workers-Model-and-Handing-Off-Work.md#choose-among-a-workers-models).
+
+### Changed
+
+- **A bigger message box.** It starts two lines tall and grows as you type, so long messages stay readable. The text is slightly larger too.
+
+---
+
 ## v2.1.8
 
 ### New
