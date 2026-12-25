@@ -184,3 +184,7 @@ More fixes are in [Troubleshooting](docs/Troubleshooting.md), and each version's
 ## About this repository
 
 This repository holds the installers and update files; Obelisk's source code isn't public. The guides are in `docs`. `latest.json` tells installed copies which version is newest, and `catalog/models.json` is the list of models Setup recommends.
+
+## License
+
+Proprietary. All rights reserved.
