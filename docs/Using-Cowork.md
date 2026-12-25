@@ -39,7 +39,7 @@ You can give Cowork a different model under **Settings → Models → Assistant 
 
 ## Personality
 
-**Settings → Assistant** sets the assistant's name and personality.
+**Settings → Assistant** sets the assistant's name and personality, and whether it may use emojis. The personalities are described in [Working with the Agent](Working-with-the-Agent.md#personality); Cowork's choice and its notes about you are separate from the Agent's.
 
 ## Related
 - [Creating Epics](Creating-Epics.md)

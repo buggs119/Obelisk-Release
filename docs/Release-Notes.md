@@ -4,6 +4,21 @@ What changed in each version, newest first. Obelisk updates itself; see [Updatin
 
 ---
 
+## v2.1.11
+
+### New
+
+- **A handoff file for every project.** The Agent keeps a `HANDOFF.md` in each project's main folder: where things stand, how to run it, what was decided and why, and what's next. It reads the file in every session and updates it after work that changed files, and again before a long conversation is compacted, so much less gets lost. It's on by default and saves without asking. See [Working with the Agent](Working-with-the-Agent.md#the-project-handoff).
+- **Nine personalities**. Choose how the Agent and Cowork talk with you: Professional, Technical, Teacher, Coach, Partner, Explorer, Reviewer, Companion or Sidekick. Teacher, for example, explains each step so you can follow and learn.
+- **Personalities that get to know you**. Each one keeps short notes on how you like to work, and adapts. You can read and remove every note, or turn this off. See [Working with the Agent](Working-with-the-Agent.md#personality).
+- **Allow emojis.** A new setting for the Agent and Cowork, off by default, so replies no longer contain emojis. To have them back, turn it on in **Settings → Agent** or **Settings → Assistant**.
+
+### Fixed
+
+- **Friendlier suggestions.** Suggested messages could end with something impatient, like "and stop asking me questions". They're now one polite request.
+
+---
+
 ## v2.1.10
 
 ### Changed

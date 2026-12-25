@@ -37,6 +37,8 @@ Below the message box:
 
 When a task finishes, the empty message box may show a suggested next message in grey. Press **Tab** or the right arrow key to use it, or just type your own.
 
+To turn suggestions off, open **Settings → Agent** and clear **Suggest what to ask next after each reply**.
+
 ## Ask a question
 
 You can ask about the work at any time, such as "Why did you use a map there?" The agent answers and stops: it doesn't go back to the task or its to-do list. It may still read files to find the answer.
@@ -73,7 +75,42 @@ Some models can think harder before answering. Open the model button in the chat
 
 ## Context and compaction
 
-A model can only hold so much conversation at once. As the meter fills, Obelisk automatically **compacts** older messages into a summary. To compact sooner, type `/compact`.
+A model can only hold so much conversation at once. As the meter fills, Obelisk automatically **compacts** older messages into a summary. To compact sooner, type `/compact`. Before it compacts, the Agent saves where things stand in the project's handoff.
+
+## The project handoff
+
+The Agent keeps a file called `HANDOFF.md` in each project's main folder. It says what the project is, its current state, how to run and check it, what was decided and why, things worth knowing, next steps and recent work. The Agent reads it in every session, so a new session starts where the last one stopped. You, a colleague or another tool can read it too.
+
+- **When it's updated:** after a task that changed files, and before a long conversation is compacted. This takes a short extra model call.
+- **Your part of it:** write anything under **Your notes** at the end, and it stays exactly as it is. You can correct the rest too; the Agent starts from your version.
+- **If you already have a `HANDOFF.md`:** the Agent reads it, but Obelisk doesn't rewrite it on its own. To take over a file Obelisk made, delete its first line.
+- **Git:** it shows up as a changed file. Commit it with your code, or add it to `.gitignore`.
+- **Permission:** it's saved without asking each time, unless **write_file** is set to **Deny** in **Settings → Permissions**.
+- **Turn it off:** open **Settings → Agent** and clear **Keep a HANDOFF.md in every project**.
+
+## Personality
+
+**Settings → Agent** sets how the Agent talks with you, from the list below.
+
+| Personality | What it's like |
+|---|---|
+| Professional | Straight to the point |
+| Technical | Digs deeper and explains how and why |
+| Teacher | Explains each step so you can follow and learn |
+| Coach | Keeps your goal in sight and suggests the next step |
+| Partner | Thinks out loud, like a colleague beside you |
+| Explorer | Curious, and offers other angles |
+| Reviewer | Checks assumptions and points out risks |
+| Companion | Warm, patient and free of jargon |
+| Sidekick | Quick, playful and a little funny |
+
+It changes how the Agent talks to you, not the style of your code, files or commit messages.
+
+**It gets to know you.** Every few replies, the personality may note something about working with you, such as "Knows React, new to Rust", and adapts. Each one keeps its own notes, and leaves out private matters like health, beliefs and money. They're listed under the personalities: **Remove** deletes one, **Start over** deletes them all, and **Let personalities learn about you** turns this off.
+
+## Emojis
+
+The Agent and Cowork don't use emojis unless you turn on **Allow emojis** in **Settings → Agent** or **Settings → Assistant**. It's one setting for both.
 
 ## Attaching files
 

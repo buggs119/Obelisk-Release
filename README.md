@@ -74,6 +74,7 @@ Next: [set up a model](docs/Setting-Up-a-Model.md), then [give the agent its fir
 - **Undoes mistakes.** Files are backed up before each step that changes them, so you can go back.
 - **Takes your next message early.** Write it while Obelisk is still working, in Agent or Cowork, and it goes when the current task finishes.
 - **Answers questions.** Ask about the work at any time. It answers without restarting the task.
+- **Keeps a handoff file.** Each project gets a `HANDOFF.md` with its current state, decisions and next steps, so new sessions pick up where you left off. You can turn this off.
 - **Plans first when it matters.** For big or unclear tasks, it writes a plan and waits for your approval.
 - **Previews your app.** The Browser tab opens your dev server, and the agent can read the page and its console errors.
 - **Uses git and GitHub.** Clone repositories, push branches, open pull requests, read CI results, and use several accounts at once.
@@ -120,6 +121,7 @@ Pair the computers on your network and run them from one. Open a worker's chats,
 | | |
 |---|---|
 | **Memory** | The Brain keeps your preferences, decisions and project facts. Browse it as a graph, and edit or delete anything. |
+| **Personalities** | Nine ways for Obelisk to work with you, from straight to the point to a teacher who explains each step. Each gets to know how you like to work, and you can read or remove its notes. |
 | **Learns from feedback** | Corrections and ratings become short lessons for next time. You can review them or turn this off. |
 | **Schedules** | Run tasks on their own, such as a nightly dependency check or a morning inbox summary. |
 | **Skills and plugins** | Install them from GitHub or npm, in the Claude Code format. |
@@ -141,7 +143,7 @@ Pair the computers on your network and run them from one. Open a worker's chats,
 - **Models run on your hardware**: this computer, or others you connect to it.
 - **It goes online for specific things**: downloading models and updates, web search and fetching, and the accounts you connect, such as GitHub and email.
 - **Passwords and tokens** stay in your system's credential store, never in settings files or exports.
-- **You choose what needs approval.** By default, reading is allowed, and editing files and running commands ask first.
+- **You choose what needs approval.** By default, reading is allowed, and editing files and running commands ask first. The project handoff file is the exception: it saves without asking, unless you turn it off or deny file writing.
 - **Some actions always ask**, even with auto-approve on: sending email, `sudo`, force-pushing, erasing disks, and deleting outside the project.
 
 ## Beta testing
@@ -158,6 +160,9 @@ Obelisk is in beta and changes often. Expect rough edges, and commit your work b
 - On a Mac: switching, adding and deleting models in oMLX while Obelisk is open.
 - The new look (v2.1.10): is anything hard to read, too faint or cut off, in light or dark?
 - Questions after a task (v2.1.10): does the agent answer and stop, with the model you use?
+- The project handoff (v2.1.11): is `HANDOFF.md` accurate, and does a new session pick up well from it?
+- Personalities (v2.1.11): do they feel different with your model, and are their notes about you right?
+- Speed (v2.1.11): are the short extra model calls after a reply noticeable on your computer?
 - Servers and clusters. They're new, and haven't been tried on much hardware yet.
 
 **Found a problem?** [Open an issue](https://github.com/buggs119/Obelisk-Release/issues/new) with:
@@ -174,7 +179,7 @@ Issues are public, so leave out passwords, tokens and private code.
 |---|---|
 | The model won't start | On Windows, switch between CUDA, Vulkan and CPU in **Settings → Models → Runtime**. On Mac, check that oMLX is running. |
 | "Model not found" on a Mac | Update to v2.1.4 or later, then click the model's name under the message box and pick one that oMLX has. |
-| It's slow or runs out of memory | Pick a smaller model in Setup. |
+| It's slow or runs out of memory | Pick a smaller model in Setup. If it's busy after each reply, turn off the project handoff, suggestions or learning in **Settings → Agent**. |
 | A worker doesn't show up | Click **Retry connection** on its card in Nodes. Put both computers on the same private network, and allow Obelisk through the firewall on Windows. |
 | A worker shows only one of its models | Update Obelisk to v2.1.9 or later on both computers. |
 | Gmail won't connect | Use an [app password](https://myaccount.google.com/apppasswords), not your normal one. |
