@@ -4,7 +4,7 @@ Obelisk is a desktop coding agent and personal assistant that runs on **local mo
 
 Step-by-step how-to guides. Pick a topic below.
 
-> **Latest: v2.1.12**: a second model no longer slows a computer down. Each one keeps only one model in memory at a time. See [Release Notes](Release-Notes.md) for what changed.
+> **Latest: v2.1.13**: Agent chats without a project, and big models that don't fit on your graphics card run faster. See [Release Notes](Release-Notes.md) for what changed.
 
 ---
 

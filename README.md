@@ -74,6 +74,7 @@ Next: [set up a model](docs/Setting-Up-a-Model.md), then [give the agent its fir
 - **Undoes mistakes.** Files are backed up before each step that changes them, so you can go back.
 - **Takes your next message early.** Write it while Obelisk is still working, in Agent or Cowork, and it goes when the current task finishes.
 - **Answers questions.** Ask about the work at any time. It answers without restarting the task.
+- **One-off chats.** Ask a quick question under **No project**, without creating a project first.
 - **Keeps a handoff file.** Each project gets a `HANDOFF.md` with its current state, decisions and next steps, so new sessions pick up where you left off. You can turn this off.
 - **Plans first when it matters.** For big or unclear tasks, it writes a plan and waits for your approval.
 - **Previews your app.** The Browser tab opens your dev server, and the agent can read the page and its console errors.

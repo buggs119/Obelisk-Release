@@ -3,6 +3,7 @@
 ## Sessions and projects
 
 - Each **project** is a folder. Its sessions are listed under it in **Agent → Sessions**.
+- For a one-off question that isn't about a project, click **No project** above your projects, then **New chat**. Each of these chats works in a folder of its own, inside your Agent folder under "No project".
 - A session is named automatically: after the first reply, Obelisk gives it a short title that sums up what it's about. To name it yourself, double-click it or use **Rename**. A name you set is never changed.
 - To sort sessions, click **New folder** above the list. Put a session in a folder with **Move**, or drag it onto the folder. See [Sorting sessions into folders](#sorting-sessions-into-folders).
 - The agent can look back at earlier sessions in the same project when it's useful.

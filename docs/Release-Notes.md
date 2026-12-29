@@ -4,6 +4,18 @@ What changed in each version, newest first. Obelisk updates itself; see [Updatin
 
 ---
 
+## v2.1.13
+
+### New
+
+- **Agent chats without a project.** For a one-off question, click **No project** above your projects on the Agent page, then **New chat**. Each chat works in a folder of its own, so you don't have to create a project first. Available in every edition.
+
+### Fixed
+
+- **Big models that don't fit on your graphics card run faster.** A dense model larger than the card's memory, such as Qwen3.8 27B on a 16 GB card, could run at a few tokens a second, and on some computers it failed to load. Obelisk now puts only the layers that fit on the card and runs the rest on the processor. It's still slower than a model that fits entirely. This may also fix chats that failed when switching to such a model. Update Obelisk on your workers too.
+
+---
+
 ## v2.1.12
 
 ### Fixed
