@@ -110,7 +110,7 @@ Pair the computers on your network and run them from one. Open a worker's chats,
   </picture>
 </p>
 
-- **Several models per computer.** Use one model for coding and another for Cowork from the same worker. Each loads when it's called, and models that don't fit in memory together take turns.
+- **Several models per computer.** Use one model for coding and another for Cowork from the same worker. Each loads when it's called, and they take turns so only one is in memory and it runs at full speed.
 - **Connection checks.** Test every paired computer at once, or retry one that dropped off.
 - **Remote desktop** to a paired Windows or Mac computer, if its user allows it.
 - **Servers.** Let the agent use a computer over SSH, or run a model there with vLLM, llama.cpp or Ollama.
@@ -155,7 +155,7 @@ Obelisk is in beta and changes often. Expect rough edges, and commit your work b
 - Setup on different graphics cards and Macs: did the recommended model fit and run well?
 - Real tasks on your own projects: where did the agent get stuck?
 - Pairing two or more computers with Nodes.
-- Two models on one worker (since v2.1.9), above all two that don't fit in its graphics memory together: do they take turns, and does every reply finish?
+- Two models on one worker (since v2.1.12 they take turns): is each one as fast as on its own, and does every reply finish?
 - Queued messages (since v2.1.9): do they go in order when a task ends?
 - On a Mac: switching, adding and deleting models in oMLX while Obelisk is open.
 - The new look (v2.1.10): is anything hard to read, too faint or cut off, in light or dark?

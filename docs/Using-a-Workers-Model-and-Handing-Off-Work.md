@@ -24,7 +24,7 @@ On the master's **Nodes** page, under **Models this computer uses**:
 
 Each worker's card lists its downloaded models, which one is loaded and which ones this computer uses.
 
-**When models load.** The worker loads a model when it's called. Models stay loaded together while they fit in its graphics memory. If the next one doesn't fit, they take turns: a reply being written finishes first, then the models swap. Switching back and forth takes longer, because each model has to load again.
+**When models load.** The worker loads a model when it's called, and keeps only one in memory at a time, so it runs at full speed. When another one is called, they take turns: a reply being written finishes first, then the models swap. Switching back and forth takes longer, because each model has to load again.
 
 **Add or remove models.** Click **Manage** on the worker's card. **Models on …** lists each model with its size and context limit. **Download another** adds one without changing what the worker itself uses, and **Delete** removes one. On a Mac worker, download and delete models in oMLX instead.
 

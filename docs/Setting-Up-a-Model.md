@@ -27,7 +27,7 @@ If you already run an OpenAI-compatible server (llama-server, LM Studio or Ollam
 
 - **On Mac, from the chat:** click the model's name under the message box and pick any model oMLX has. In Cowork, this changes only Cowork's model.
 - **Settings → Models → Agent model** sets the model the coding agent uses.
-- **Settings → Models → Assistant model** can give Cowork a model of its own. If the two don't fit in memory together, Obelisk unloads the idle one first.
+- **Settings → Models → Assistant model** can give Cowork a model of its own. Obelisk keeps one model in memory at a time, so switching between the two takes a moment while the other one loads.
 - **Add from Hugging Face** and **Add from Ollama** (Windows) download models that aren't in the catalog.
 - **Downloaded models** lists what's on disk, where you can delete models you no longer use.
 - **Runtime** (Windows) switches between CUDA, Vulkan and CPU builds.

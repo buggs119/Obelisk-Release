@@ -4,6 +4,14 @@ What changed in each version, newest first. Obelisk updates itself; see [Updatin
 
 ---
 
+## v2.1.12
+
+### Fixed
+
+- **A second model no longer slows everything down.** A computer with one model loaded that was given another could run at a tenth of its speed, because both stayed in memory and the newer one ended up partly in slow system memory. Now each computer keeps only one model in memory: before another one loads, the one in use finishes its reply and is unloaded. If the Agent and Cowork use different models, switching between them takes a moment while the other loads. On a Mac, Obelisk unloads the models it used before in oMLX, but never pinned ones or ones you use with other apps. Update Obelisk on your workers too.
+
+---
+
 ## v2.1.11
 
 ### New
