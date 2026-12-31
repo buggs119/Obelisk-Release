@@ -7,6 +7,10 @@
         "^llama-b\\d+-bin-win-cuda-12\\.4-x64\\.zip$",
         "^cudart-llama-bin-win-cuda-12\\.4-x64\\.zip$"
       ],
+      "windows-cuda13": [
+        "^llama-b\\d+-bin-win-cuda-13\\.\\d+-x64\\.zip$",
+        "^cudart-llama-bin-win-cuda-13\\.\\d+-x64\\.zip$"
+      ],
       "windows-vulkan": [
         "^llama-b\\d+-bin-win-vulkan-x64\\.zip$"
       ],
