@@ -9,6 +9,10 @@ Skills and plugins extend what Obelisk can do. Obelisk understands the Claude Co
 3. Obelisk inspects it and lists what's inside. If it's a marketplace or a collection, filter and pick the items you want.
 4. Install.
 
+## Ask the Agent to install one
+
+In an Agent session, paste the link and ask the Agent to install it, for example "Install https://github.com/owner/repo". Obelisk asks you to approve the install, even with auto-approve on. The Agent then reads what the plugin needs. For each program that's missing, such as a decompiler like Ghidra, it asks whether to install it, and installs only what you agree to, on your computer. Then it sets up the plugin to use them and checks that it works.
+
 ## What each part does
 
 | Part | In Obelisk |

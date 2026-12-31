@@ -125,7 +125,7 @@ Pair the computers on your network and run them from one. Open a worker's chats,
 | **Personalities** | Nine ways for Obelisk to work with you, from straight to the point to a teacher who explains each step. Each gets to know how you like to work, and you can read or remove its notes. |
 | **Learns from feedback** | Corrections and ratings become short lessons for next time. You can review them or turn this off. |
 | **Schedules** | Run tasks on their own, such as a nightly dependency check or a morning inbox summary. |
-| **Skills and plugins** | Install them from GitHub or npm, in the Claude Code format. |
+| **Skills and plugins** | Install them from GitHub or npm, in the Claude Code format, or give the Agent a link: it installs the plugin and, with your OK, the programs it needs. |
 | **MCP servers** | Add tools from local MCP servers. |
 | **Devices** | Work with SSH machines and serial boards: Raspberry Pi Pico, Arduino, ESP32 and Flipper Zero. **Send to Agent** starts a session that already knows the device. |
 | **Hooks** | Run your own commands around the agent's actions, such as tests that must pass before it can finish. |

@@ -4,6 +4,18 @@ What changed in each version, newest first. Obelisk updates itself; see [Updatin
 
 ---
 
+## v2.1.15
+
+### New
+
+- **The Agent installs plugins for you.** Give it a link to a plugin and ask it to install it. Obelisk asks you to approve the install. The Agent then asks before installing each program the plugin needs (a decompiler such as Ghidra, say), installs only what you agree to, on your computer, and sets up the plugin to use them. Available in every edition. See [Installing Skills and Plugins](Installing-Skills-and-Plugins.md).
+
+### Fixed
+
+- **Chats on a worker's model no longer compact all the time.** The master sized the conversation by its own model, often much smaller than the worker's, so a new chat started more than half full and compacted at almost every step. It now uses the worker's model's size. Update Obelisk on your workers too.
+
+---
+
 ## v2.1.14
 
 ### New

@@ -4,7 +4,7 @@ Obelisk is a desktop coding agent and personal assistant that runs on **local mo
 
 Step-by-step how-to guides. Pick a topic below.
 
-> **Latest: v2.1.14**: Load and Unload buttons for models, and RTX 50-series cards run models much faster. See [Release Notes](Release-Notes.md) for what changed.
+> **Latest: v2.1.15**: the Agent installs plugins for you, and chats on a worker's model no longer compact all the time. See [Release Notes](Release-Notes.md) for what changed.
 
 ---
 
