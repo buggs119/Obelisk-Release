@@ -30,7 +30,8 @@ If you already run an OpenAI-compatible server (llama-server, LM Studio or Ollam
 - **Settings → Models → Assistant model** can give Cowork a model of its own. Obelisk keeps one model in memory at a time, so switching between the two takes a moment while the other one loads.
 - **Add from Hugging Face** and **Add from Ollama** (Windows) download models that aren't in the catalog.
 - **Downloaded models** lists what's on disk, where you can delete models you no longer use.
-- **Runtime** (Windows) switches between CUDA, Vulkan and CPU builds.
+- **Runtime** (Windows) switches between CUDA, Vulkan and CPU builds. An RTX 50-series card gets the newer CUDA 13 build.
+- **Unload** (Windows), next to the Agent model, frees the memory the model uses; **Load** loads it again. Your next message loads it too. A worker's **Manage** page on the master has the same buttons.
 
 ## Where it shows
 

@@ -111,7 +111,7 @@ Pair the computers on your network and run them from one. Open a worker's chats,
   </picture>
 </p>
 
-- **Several models per computer.** Use one model for coding and another for Cowork from the same worker. Each loads when it's called, and they take turns so only one is in memory and it runs at full speed.
+- **Several models per computer.** Use one model for coding and another for Cowork from the same worker. Each loads when it's called, and they take turns so only one is in memory and it runs at full speed. **Unload** frees a computer's memory when you're done, and **Load** brings the model back.
 - **Connection checks.** Test every paired computer at once, or retry one that dropped off.
 - **Remote desktop** to a paired Windows or Mac computer, if its user allows it.
 - **Servers.** Let the agent use a computer over SSH, or run a model there with vLLM, llama.cpp or Ollama.
@@ -180,7 +180,7 @@ Issues are public, so leave out passwords, tokens and private code.
 |---|---|
 | The model won't start | On Windows, switch between CUDA, Vulkan and CPU in **Settings → Models → Runtime**. On Mac, check that oMLX is running. |
 | "Model not found" on a Mac | Update to v2.1.4 or later, then click the model's name under the message box and pick one that oMLX has. |
-| It's slow or runs out of memory | Pick a smaller model in Setup. If it's busy after each reply, turn off the project handoff, suggestions or learning in **Settings → Agent**. |
+| It's slow or runs out of memory | Press **Unload** in **Settings → Models**, then send your message again. Pick a smaller model in Setup. If it's busy after each reply, turn off the project handoff, suggestions or learning in **Settings → Agent**. |
 | A worker doesn't show up | Click **Retry connection** on its card in Nodes. Put both computers on the same private network, and allow Obelisk through the firewall on Windows. |
 | A worker shows only one of its models | Update Obelisk to v2.1.9 or later on both computers. |
 | Gmail won't connect | Use an [app password](https://myaccount.google.com/apppasswords), not your normal one. |

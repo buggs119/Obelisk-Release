@@ -4,6 +4,23 @@ What changed in each version, newest first. Obelisk updates itself; see [Updatin
 
 ---
 
+## v2.1.14
+
+### New
+
+- **Load and Unload buttons for models.** In **Settings → Models**, **Unload** frees the memory your model uses, and **Load** loads it again (your next message also loads it). On the master, a worker's **Manage** page has the same buttons. Unload stops every model on that computer, including any model server Obelisk lost track of. Available in every edition.
+
+### Fixed
+
+- **RTX 50-series graphics cards run models much faster.** On Windows, Obelisk used a llama.cpp build made before these cards, so they ran far below their speed. Obelisk now downloads the newer CUDA 13 build for them, the next time you switch models or pick the runtime in **Settings → Models**.
+- **The speed shown is the model's real writing speed.** It counted the time spent reading your message and the files it was given, so it could show a few tokens a second for a model writing many times faster.
+- **A worker shows its model as running when any of its models is loaded,** not only its Agent model, so a model the master asked for no longer uses memory while the worker says nothing is loaded.
+- **The server log keeps the lines about the graphics card,** which show how much of the model is on it, even when the log gets long.
+
+Update Obelisk on your workers too.
+
+---
+
 ## v2.1.13
 
 ### New
