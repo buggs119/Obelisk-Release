@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "llama_cpp": {
     "repo": "ggml-org/llama.cpp",
     "assets": {
